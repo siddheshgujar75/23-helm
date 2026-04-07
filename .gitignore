@@ -1,0 +1,2 @@
+echo "linux-amd64/" >> .gitignore
+echo "*.tar.gz" >> .gitignore
